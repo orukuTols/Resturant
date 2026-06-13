@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&display=swap');
+
+body{
+   background-image: url(images/rest.jpg);
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+margin: 0;
+width: 100%;
+}
+
+header {
+    width: 100%;
+    background-color: rgba(188, 120, 31, 0.771); 
+    
+    border-bottom: 2px solid black;
+    padding-top: 1.4%;
+    padding-bottom: 1.4%;
+    display: flex;
+    justify-content: space-around;
+  transition: background-color 2s ease-in-out , border-bottom 2s ease-in-out;
+  
+}
+
+header:hover {
+   background-color: rgba(13, 47, 199, 0.422);
+    
+    cursor: pointer;
+   
+}
+
+header button {
+   font-size: x-large;
+   border: 2px solid red;
+   border-radius: 3%;
+   font-weight: bold;
+   font-family: Libre Baskerville, serif;
+   font-style: italic;
+   background-color: rgb(230, 224, 224);
+    padding-top: 3%;
+   padding-bottom: 3%;
+   transition: color 2s ease-in-out , background-color 1s ease-in-out, border 2s ease-in-out, text-decoration 2s ease-in-out;
+}
+
+
+
+button:hover {
+    background-color: darkblue;
+    text-decoration: underline dotted;
+    color: gold;
+    border: 2px solid gold;
+    cursor: pointer;
+}
+
+#rest-Name{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size: xx-large;
+    font-family: 'Lucida Handwriting', cursive;
+    color: gold;
+   
+    margin-top: 2%;
+    margin-bottom: 2%;
+
+}
+
+@media (max-width: 600px) {
+    #rest-Name {
+        font-size: x-large;
+    }
+}
+
+#rest-Name p{
+    margin: 0;
+    padding: 1%;
+    background-color: black;
+    border-radius: 3%;
+    border: 4px solid rgb(72, 8, 125);
+    text-shadow: 2px 2px darkblue  ;
+       transition: color 2s ease-in-out , background-color 1s ease-in-out, border 2s ease-in-out, text-decoration 2s ease-in-out;
+}
+
+#rest-Name p:hover {
+   
+    color: gold;
+    border: 4px solid rgb(7, 204, 145);
+    cursor: pointer; 
+}
+
+h1 {
+  margin: 5px 0;
+}
+
